@@ -1,0 +1,9 @@
+/* @import 'tailwindcss';
+@plugin '@tailwindcss/typography'; */
+
+@theme {
+	--font-dagny: 'Dagny', sans-serif;
+	--font-sun: 'Sun', sans-serif;
+	--font-meta: 'Meta Serif', serif;
+	--font-charter: 'Charter', serif;
+}

@@ -1,0 +1,143 @@
+@font-face {
+    font-family: "Dagny";
+    src: 
+        url('fonts/DagnyOT-Bold.otf') format('opentype');
+    font-weight: 700
+}
+
+@font-face {
+    font-family: "Dagny";
+    src: 
+        url('fonts/DagnyOT-BoldIta.otf') format('opentype');
+    font-weight: 700;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: "Dagny";
+    src: 
+        url('fonts/DagnyOT-Ita.otf') format('opentype');
+    font-weight: 400;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: "Dagny";
+    src: 
+        url('fonts/DagnyOT-Light.otf') format('opentype');
+    font-weight: 300;
+}
+
+@font-face {
+    font-family: "Dagny";
+    src: 
+        url('fonts/DagnyOT-LightIta.otf') format('opentype');
+    font-weight: 300;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: "Dagny";
+    src: 
+        url('fonts/DagnyOT.otf') format('opentype');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "Meta Serif";
+    src: 
+        url('fonts/MetaSerifOT-Bold.otf') format('opentype');
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: "Meta Serif";
+    src: 
+        url('fonts/MetaSerifOT-BoldItalic.otf') format('opentype');
+    font-weight: 700;
+    font-style: italic;
+}
+
+
+@font-face {
+    font-family: "Meta Serif";
+    src: 
+        url('fonts/MetaSerifOT-Book.otf') format('opentype');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "Meta Serif";
+    src: 
+        url('fonts/MetaSerifOT-BookItalic.otf') format('opentype');
+    font-weight: 400;
+    font-style: italic;
+}
+
+
+@font-face {
+    font-family: "Sun";
+    src: 
+        url('fonts/SunST-Bold.otf') format('opentype');
+    font-weight: 700;
+}
+
+
+@font-face {
+    font-family: "Sun";
+    src: 
+        url('fonts/SunST-BoldItalic.otf') format('opentype');
+    font-weight: 700;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: "Sun";
+    src: 
+        url('fonts/SunST-ExtraBold.otf') format('opentype');
+    font-weight: 800;
+}
+
+@font-face {
+    font-family: "Sun";
+    src: 
+        url('fonts/SunST-ExtraBoldItalic.otf') format('opentype');
+    font-weight: 800;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: "Sun";
+    src: 
+        url('fonts/SunST-Italic.otf') format('opentype');
+    font-weight: 400;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: "Sun";
+    src: 
+        url('fonts/SunST-Light.otf') format('opentype');
+    font-weight: 300;
+}
+
+@font-face {
+    font-family: "Sun";
+    src: 
+        url('fonts/SunST-LightItalic.otf') format('opentype');
+    font-weight: 300;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: "Sun";
+    src: 
+        url('fonts/SunST-Regular.otf') format('opentype');
+    font-weight: 400;
+}
+
+
+
+
+
+
