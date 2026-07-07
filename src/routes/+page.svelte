@@ -16,7 +16,6 @@
 
 <div class="app-container">
 	<!-- ADD YOUR HTML ELEMENTS HERE -->
-	 <h1>hullo</h1>
 </div>
 
 <style>
