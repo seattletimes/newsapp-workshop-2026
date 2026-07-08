@@ -1,143 +1,161 @@
 @font-face {
-    font-family: "Dagny";
-    src: 
-        url('fonts/DagnyOT-Bold.otf') format('opentype');
-    font-weight: 700
+	font-family: 'Dagny';
+	src: url('https://maplibre.seattletimes.com/fonts-raw/DagnyOT-Bold.otf') format('opentype');
+	font-weight: 700;
 }
 
 @font-face {
-    font-family: "Dagny";
-    src: 
-        url('fonts/DagnyOT-BoldIta.otf') format('opentype');
-    font-weight: 700;
-    font-style: italic;
+	font-family: 'Dagny';
+	src: url('https://maplibre.seattletimes.com/fonts-raw/DagnyOT-BoldIta.otf') format('opentype');
+	font-weight: 700;
+	font-style: italic;
 }
 
 @font-face {
-    font-family: "Dagny";
-    src: 
-        url('fonts/DagnyOT-Ita.otf') format('opentype');
-    font-weight: 400;
-    font-style: italic;
+	font-family: 'Dagny';
+	src: url('https://maplibre.seattletimes.com/fonts-raw/DagnyOT-Ita.otf') format('opentype');
+	font-weight: 400;
+	font-style: italic;
 }
 
 @font-face {
-    font-family: "Dagny";
-    src: 
-        url('fonts/DagnyOT-Light.otf') format('opentype');
-    font-weight: 300;
+	font-family: 'Dagny';
+	src: url('https://maplibre.seattletimes.com/fonts-raw/DagnyOT-Light.otf') format('opentype');
+	font-weight: 300;
 }
 
 @font-face {
-    font-family: "Dagny";
-    src: 
-        url('fonts/DagnyOT-LightIta.otf') format('opentype');
-    font-weight: 300;
-    font-style: italic;
+	font-family: 'Dagny';
+	src: url('https://maplibre.seattletimes.com/fonts-raw/DagnyOT-LightIta.otf') format('opentype');
+	font-weight: 300;
+	font-style: italic;
 }
 
 @font-face {
-    font-family: "Dagny";
-    src: 
-        url('fonts/DagnyOT.otf') format('opentype');
-    font-weight: 400;
+	font-family: 'Dagny';
+	src: url('https://maplibre.seattletimes.com/fonts-raw/DagnyOT.otf') format('opentype');
+	font-weight: 400;
 }
 
 @font-face {
-    font-family: "Meta Serif";
-    src: 
-        url('fonts/MetaSerifOT-Bold.otf') format('opentype');
-    font-weight: 700;
+	font-family: 'Meta Serif';
+	src: url('https://maplibre.seattletimes.com/fonts-raw/MetaSerifOT-Bold.otf') format('opentype');
+	font-weight: 700;
 }
 
 @font-face {
-    font-family: "Meta Serif";
-    src: 
-        url('fonts/MetaSerifOT-BoldItalic.otf') format('opentype');
-    font-weight: 700;
-    font-style: italic;
-}
-
-
-@font-face {
-    font-family: "Meta Serif";
-    src: 
-        url('fonts/MetaSerifOT-Book.otf') format('opentype');
-    font-weight: 400;
+	font-family: 'Meta Serif';
+	src: url('https://maplibre.seattletimes.com/fonts-raw/MetaSerifOT-BoldItalic.otf')
+		format('opentype');
+	font-weight: 700;
+	font-style: italic;
 }
 
 @font-face {
-    font-family: "Meta Serif";
-    src: 
-        url('fonts/MetaSerifOT-BookItalic.otf') format('opentype');
-    font-weight: 400;
-    font-style: italic;
-}
-
-
-@font-face {
-    font-family: "Sun";
-    src: 
-        url('fonts/SunST-Bold.otf') format('opentype');
-    font-weight: 700;
-}
-
-
-@font-face {
-    font-family: "Sun";
-    src: 
-        url('fonts/SunST-BoldItalic.otf') format('opentype');
-    font-weight: 700;
-    font-style: italic;
+	font-family: 'Meta Serif';
+	src: url('https://maplibre.seattletimes.com/fonts-raw/MetaSerifOT-Book.otf') format('opentype');
+	font-weight: 400;
 }
 
 @font-face {
-    font-family: "Sun";
-    src: 
-        url('fonts/SunST-ExtraBold.otf') format('opentype');
-    font-weight: 800;
+	font-family: 'Meta Serif';
+	src: url('https://maplibre.seattletimes.com/fonts-raw/MetaSerifOT-BookItalic.otf')
+		format('opentype');
+	font-weight: 400;
+	font-style: italic;
 }
 
 @font-face {
-    font-family: "Sun";
-    src: 
-        url('fonts/SunST-ExtraBoldItalic.otf') format('opentype');
-    font-weight: 800;
-    font-style: italic;
+	font-family: 'Charter';
+	src: url('https://maplibre.seattletimes.com/fonts-raw/Charter-Roman-01.ttf') format('truetype');
+	font-weight: 400;
+	font-style: italic;
 }
 
 @font-face {
-    font-family: "Sun";
-    src: 
-        url('fonts/SunST-Italic.otf') format('opentype');
-    font-weight: 400;
-    font-style: italic;
+	font-family: 'Charter';
+	src: url('https://maplibre.seattletimes.com/fonts-raw/Charter-Italic-02.ttf') format('truetype');
+	font-weight: 400;
+	font-style: italic;
 }
 
 @font-face {
-    font-family: "Sun";
-    src: 
-        url('fonts/SunST-Light.otf') format('opentype');
-    font-weight: 300;
+	font-family: 'Charter';
+	src: url('https://maplibre.seattletimes.com/fonts-raw/Charter-BoldItalic-03.ttf')
+		format('truetype');
+	font-weight: 700;
+	font-style: italic;
 }
 
 @font-face {
-    font-family: "Sun";
-    src: 
-        url('fonts/SunST-LightItalic.otf') format('opentype');
-    font-weight: 300;
-    font-style: italic;
+	font-family: 'Charter';
+	src: url('https://maplibre.seattletimes.com/fonts-raw/Charter-Bold-04.ttf') format('truetype');
+	font-weight: 700;
 }
 
 @font-face {
-    font-family: "Sun";
-    src: 
-        url('fonts/SunST-Regular.otf') format('opentype');
-    font-weight: 400;
+	font-family: 'Charter';
+	src: url('https://maplibre.seattletimes.com/fonts-raw/Charter-BlackItalic-05.ttf')
+		format('truetype');
+	font-weight: 900;
+	font-style: italic;
 }
 
+@font-face {
+	font-family: 'Charter';
+	src: url('https://maplibre.seattletimes.com/fonts-raw/Charter-Black-06.ttf') format('truetype');
+	font-weight: 900;
+}
 
+@font-face {
+	font-family: 'Sun';
+	src: url('https://maplibre.seattletimes.com/fonts-raw/SunST-Bold.otf') format('opentype');
+	font-weight: 700;
+}
 
+@font-face {
+	font-family: 'Sun';
+	src: url('https://maplibre.seattletimes.com/fonts-raw/SunST-BoldItalic.otf') format('opentype');
+	font-weight: 700;
+	font-style: italic;
+}
 
+@font-face {
+	font-family: 'Sun';
+	src: url('https://maplibre.seattletimes.com/fonts-raw/SunST-ExtraBold.otf') format('opentype');
+	font-weight: 800;
+}
 
+@font-face {
+	font-family: 'Sun';
+	src: url('https://maplibre.seattletimes.com/fonts-raw/SunST-ExtraBoldItalic.otf')
+		format('opentype');
+	font-weight: 800;
+	font-style: italic;
+}
 
+@font-face {
+	font-family: 'Sun';
+	src: url('https://maplibre.seattletimes.com/fonts-raw/SunST-Italic.otf') format('opentype');
+	font-weight: 400;
+	font-style: italic;
+}
+
+@font-face {
+	font-family: 'Sun';
+	src: url('https://maplibre.seattletimes.com/fonts-raw/SunST-Light.otf') format('opentype');
+	font-weight: 300;
+}
+
+@font-face {
+	font-family: 'Sun';
+	src: url('https://maplibre.seattletimes.com/fonts-raw/SunST-LightItalic.otf') format('opentype');
+	font-weight: 300;
+	font-style: italic;
+}
+
+@font-face {
+	font-family: 'Sun';
+	src: url('https://maplibre.seattletimes.com/fonts-raw/SunST-Regular.otf') format('opentype');
+	font-weight: 400;
+}
