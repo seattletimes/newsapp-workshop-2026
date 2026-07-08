@@ -4,7 +4,7 @@
 	const HEIGHT = 600;
 	const PADDING = 50;
 
-	let yAxisG, xAxisG;
+	// let yAxisG, xAxisG;
 
 	// const scaleY = $derived(
 	// 	d3
