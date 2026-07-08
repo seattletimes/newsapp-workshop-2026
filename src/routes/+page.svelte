@@ -1,16 +1,5 @@
 <!-- Hello! This is the main page of your app -->
 <script>
-	import { onMount } from 'svelte';
-	import { mq } from '$lib/hooks/isMobile.svelte';
-
-	const mobile = $derived(mq.current);
-
-	onMount(async () => {
-		// Sidechain tells the parent Wordpress page to adjust the container height to match your app height.
-		const Sidechain = (await import('@nprapps/sidechain')).default;
-		Sidechain.registerGuest();
-	});
-
 	// YOUR JAVASCRIPT GOES HERE
 </script>
 
