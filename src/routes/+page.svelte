@@ -111,6 +111,5 @@
 	}
 
 	svg {
-		/* border: 1px solid cornflowerblue; */
 	}
 </style>
