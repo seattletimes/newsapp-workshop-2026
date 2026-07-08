@@ -16,7 +16,7 @@
 
 	let selectedYear = $state(2025);
 
-	const WIDTH = 1200;
+	const WIDTH = 900;
 	const HEIGHT = 600;
 	const PADDING = 50;
 
@@ -67,25 +67,27 @@
 			<option value={year}>{year}</option>
 		{/each}
 	</select>
-	<svg width={WIDTH} height={HEIGHT}>
-		<g bind:this={yAxisG} transform="translate({PADDING}, 0)"></g>
-		<g bind:this={xAxisG} transform="translate(0, {HEIGHT - PADDING})"></g>
-		<g>
-			{#each filtData as day}
-				<rect
-					x={scaleX(new Date(day.date)) - barWidth / 2}
-					y={scaleY(day.count)}
-					width={barWidth}
-					height={HEIGHT - PADDING - scaleY(day.count)}
-					stroke={'#0a517a'}
-					fill={'#387ea6'}
-					onmouseenter={() => d3.select(this).attr('fill', 'darkblue')}
-					onmouseleave={() => d3.select(this).attr('fill', '#387ea6')}
-				></rect>
-				<!-- <circle cx={scaleX(new Date(day.date))} cy={scaleY(day.count)} r={2}> </circle> -->
-			{/each}
-		</g>
-	</svg>
+	<div>
+		<svg width={WIDTH} height={HEIGHT}>
+			<g bind:this={yAxisG} transform="translate({PADDING}, 0)"></g>
+			<g bind:this={xAxisG} transform="translate(0, {HEIGHT - PADDING})"></g>
+			<g>
+				{#each filtData as day}
+					<rect
+						x={scaleX(new Date(day.date)) - barWidth / 2}
+						y={scaleY(day.count)}
+						width={barWidth}
+						height={HEIGHT - PADDING - scaleY(day.count)}
+						stroke={'#0a517a'}
+						fill={'#387ea6'}
+						onmouseenter={() => d3.select(this).attr('fill', 'darkblue')}
+						onmouseleave={() => d3.select(this).attr('fill', '#387ea6')}
+					></rect>
+					<!-- <circle cx={scaleX(new Date(day.date))} cy={scaleY(day.count)} r={2}> </circle> -->
+				{/each}
+			</g>
+		</svg>
+	</div>
 </div>
 
 <style>
