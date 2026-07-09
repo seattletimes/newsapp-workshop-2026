@@ -1,39 +1,50 @@
 <!-- Hello! This is the main page of your app -->
 <script>
-	const WIDTH = 1200;
+	import * as d3 from 'd3'
+	import data from '$lib/data/cyclist-count-fremont.json'
+
+	const WIDTH = 900;
 	const HEIGHT = 600;
 	const PADDING = 50;
 
-	// let yAxisG, xAxisG;
+	let filtData = data.filter((d) => d.year === 2025)
 
-	// const scaleY = $derived(
-	// 	d3
-	// 		.scaleLinear()
-	// 		.domain(d3.extent(filtData, (d) => d.count))
-	// 		.range([HEIGHT - PADDING, PADDING])
-	// );
+	let yAxisG, xAxisG;
 
-	// const yAxis = $derived(d3.axisLeft(scaleY));
+	const scaleY = d3
+			.scaleLinear()
+			.domain(d3.extent(filtData, (d) => d.count))
+			.range([HEIGHT - PADDING, PADDING])
+	;
 
-	// const scaleX = $derived(
-	// 	d3
-	// 		.scaleTime()
-	// 		.domain(d3.extent(filtData, (d) => new Date(d.date)))
-	// 		.range([PADDING, WIDTH - PADDING])
-	// );
+	const yAxis = d3.axisLeft(scaleY);
 
-	// const xAxis = $derived(d3.axisBottom(scaleX).tickFormat(d3.timeFormat('%b')));
+	const scaleX = d3
+			.scaleTime()
+			.domain(d3.extent(filtData, (d) => new Date(d.date)))
+			.range([PADDING, WIDTH - PADDING])
+	
 
-	// $effect(() => {
-	// 	d3.select(yAxisG).call(yAxis);
-	// 	d3.select(xAxisG).call(xAxis);
-	// });
+	const xAxis = d3.axisBottom(scaleX).tickFormat(d3.timeFormat('%b'));
+
+	$effect(() => {
+		d3.select(yAxisG).call(yAxis);
+		d3.select(xAxisG).call(xAxis);
+	});
 </script>
 
 <div class="app-container">
 	<svg width={WIDTH} height={HEIGHT}>
 		<g bind:this={yAxisG} transform="translate({PADDING}, 0)"></g>
 		<g bind:this={xAxisG} transform="translate(0, {HEIGHT - PADDING})"></g>
+		{#each filtData as dataPoint}
+			<circle 
+				key={dataPoint.count}
+				cx={scaleX(new Date(dataPoint.date))} 
+				cy={scaleY(dataPoint.count)}
+				r={2}>
+			</circle>
+		{/each}
 	</svg>
 </div>
 
